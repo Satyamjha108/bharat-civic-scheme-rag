@@ -1,6 +1,6 @@
 # Bharat Civic Scheme RAG
 
-[![Live Interactive Demo](https://img.shields.io/badge/🤗%20Hugging%20Face%20Spaces-Live%20Interactive%20Demo-FFD21E?style=for-the-badge)](https://huggingface.co/spaces/Satyamjha108/bharat-civic-scheme-rag)
+[![Live Interactive Demo](https://img.shields.io/badge/GitHub%20Pages-Live%20Interactive%20Demo-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://satyamjha108.github.io/bharat-civic-scheme-rag/)
 
 A grounded **Hybrid Retrieval-Augmented Generation (RAG)** assistant that helps Indian students and citizens check **eligibility**, **required documents**, and **step-by-step application workflows** across education, healthcare, and skill schemes.
 
