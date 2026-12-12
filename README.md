@@ -1,5 +1,7 @@
 # Bharat Civic Scheme RAG
 
+[![Live Interactive Demo](https://img.shields.io/badge/🤗%20Hugging%20Face%20Spaces-Live%20Interactive%20Demo-FFD21E?style=for-the-badge)](https://huggingface.co/spaces/Satyamjha108/bharat-civic-scheme-rag)
+
 A grounded **Hybrid Retrieval-Augmented Generation (RAG)** assistant that helps Indian students and citizens check **eligibility**, **required documents**, and **step-by-step application workflows** across education, healthcare, and skill schemes.
 
 ---
@@ -59,7 +61,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 # Start FastAPI + Web UI (http://127.0.0.1:8000)
-uvicorn app.main:app --reload
+uvicorn src.main:app --reload
 
 # Run reproducible benchmarks & quality gates
 python scripts/benchmark.py

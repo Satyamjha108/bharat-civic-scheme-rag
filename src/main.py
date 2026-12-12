@@ -7,8 +7,8 @@ from pathlib import Path
 from fastapi import FastAPI
 from fastapi.responses import HTMLResponse
 
-from app.rag import CivicSchemeRAG
-from app.schemas import (
+from src.rag import CivicSchemeRAG
+from src.schemas import (
     EligibilityCheckRequest,
     EligibilityCheckResponse,
     SchemeQueryRequest,

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from fastapi.testclient import TestClient
 
-from app.main import app
+from src.main import app
 
 
 def test_health_and_schemes_list() -> None:

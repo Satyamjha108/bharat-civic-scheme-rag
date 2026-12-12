@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import time
 
-from app.retrieval import RetrievedScheme, SchemeRetriever
-from app.schemas import (
+from src.retrieval import RetrievedScheme, SchemeRetriever
+from src.schemas import (
     EligibilityCheckRequest,
     EligibilityCheckResponse,
     EligibilityItem,
