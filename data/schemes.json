@@ -1,0 +1,152 @@
+[
+  {
+    "scheme_id": "nsp-post-matric",
+    "name": "National Scholarship Portal (NSP) Post-Matric Scholarship",
+    "category": "Education",
+    "ministry": "Ministry of Minority Affairs / Social Justice & Empowerment",
+    "benefit": "Tuition fee reimbursement and maintenance allowance up to INR 12,000/year for hostellers and day scholars.",
+    "eligibility": {
+      "target_group": "Indian students studying in Class 11, 12, UG, PG, PhD, or technical/diploma courses",
+      "max_family_income_inr": 250000,
+      "min_previous_marks_pct": 50,
+      "states": ["All India"]
+    },
+    "required_documents": [
+      "Aadhaar Card linked to active bank account",
+      "Income Certificate issued by competent authority",
+      "Previous academic year marksheet",
+      "Bonafide Student Certificate from institute",
+      "Fee receipt and bank passbook copy"
+    ],
+    "application_steps": [
+      "Register on scholarships.gov.in using Aadhaar OTR (One Time Registration).",
+      "Complete profile, academic details, and select Post-Matric Scholarship scheme.",
+      "Upload scanned copies of Income Certificate, marksheet, and bonafide certificate.",
+      "Submit application and download acknowledgment for institute-level verification."
+    ],
+    "official_portal": "https://scholarships.gov.in"
+  },
+  {
+    "scheme_id": "aicte-pragati",
+    "name": "AICTE Pragati Scholarship for Girl Students",
+    "category": "Education",
+    "ministry": "Ministry of Education (AICTE)",
+    "benefit": "INR 50,000 per annum for every year of study (tuition, books, and equipment) for up to 4 years.",
+    "eligibility": {
+      "target_group": "Girl students admitted to 1st year of Degree/Diploma in AICTE-approved technical institutions",
+      "max_family_income_inr": 800000,
+      "max_girls_per_family": 2,
+      "states": ["All India"]
+    },
+    "required_documents": [
+      "10th and 12th / Diploma marksheets",
+      "Family Income Certificate (< INR 8 Lakh)",
+      "AICTE Institution Admission Letter",
+      "Aadhaar Card and Aadhaar-seeded Bank Passbook",
+      "Parent declaration confirming up to two girl children"
+    ],
+    "application_steps": [
+      "Obtain admission in an AICTE-approved Degree or Diploma engineering/technical course.",
+      "Log in to scholarships.gov.in under AICTE Pragati Scheme.",
+      "Upload income, admission, and academic documents.",
+      "Track institute and state technical education board verification online."
+    ],
+    "official_portal": "https://www.aicte-india.org/schemes/students-development-schemes/Pragati"
+  },
+  {
+    "scheme_id": "pm-yasasvi",
+    "name": "PM-YASASVI Post-Matric Scholarship (OBC/EBC/DNT)",
+    "category": "Education",
+    "ministry": "Ministry of Social Justice and Empowerment",
+    "benefit": "Financial assistance covering compulsory non-refundable fees and academic allowance up to INR 20,000/year.",
+    "eligibility": {
+      "target_group": "OBC, EBC, and DNT students enrolled in post-matriculation courses",
+      "max_family_income_inr": 250000,
+      "states": ["All India"]
+    },
+    "required_documents": [
+      "Caste / Category Certificate (OBC/EBC/DNT)",
+      "Annual Family Income Certificate (< INR 2.5 Lakh)",
+      "Aadhaar Card and Bank Account Passbook",
+      "Current year Admission & Fee Receipt"
+    ],
+    "application_steps": [
+      "Apply via National Scholarship Portal (NSP) or state scholarship portal.",
+      "Verify OBC/EBC/DNT category and family income credentials.",
+      "Submit institute-verified form before the annual deadline."
+    ],
+    "official_portal": "https://yet.nta.ac.in"
+  },
+  {
+    "scheme_id": "vidya-lakshmi",
+    "name": "PM-Vidyalaxmi Education Loan Portal",
+    "category": "Education",
+    "ministry": "Department of Higher Education",
+    "benefit": "Collateral-free education loans up to INR 7.5 Lakh and 3% interest subvention for eligible families up to INR 8 Lakh income.",
+    "eligibility": {
+      "target_group": "Students admitted to Quality Higher Education Institutions (QHEIs) in India",
+      "max_family_income_inr": 800000,
+      "states": ["All India"]
+    },
+    "required_documents": [
+      "Institution Admission Offer Letter and Fee Schedule",
+      "PAN and Aadhaar of Student and Co-applicant",
+      "Family Income Proof / ITR",
+      "10th, 12th, and Entrance Exam scorecards"
+    ],
+    "application_steps": [
+      "Create student account on pmvidyalaxmi.co.in.",
+      "Fill Common Education Loan Application Form (CELAF).",
+      "Select preferred banks and submit documents digitally.",
+      "Claim interest subvention credit directly via DBT."
+    ],
+    "official_portal": "https://pmvidyalaxmi.co.in"
+  },
+  {
+    "scheme_id": "ayushman-bharat-pmjay",
+    "name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "category": "Healthcare",
+    "ministry": "Ministry of Health and Family Welfare",
+    "benefit": "Cashless secondary and tertiary hospitalization cover of INR 5 Lakh per family per year.",
+    "eligibility": {
+      "target_group": "Economically vulnerable families listed in SECC 2011 / eligible state ration card holders and senior citizens 70+",
+      "max_family_income_inr": null,
+      "states": ["All India"]
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Ration Card / Family ID",
+      "PM-JAY Beneficiary e-Card"
+    ],
+    "application_steps": [
+      "Check eligibility on beneficiary.nha.gov.in using mobile number or ration card.",
+      "Complete Aadhaar e-KYC at nearest CSC or via Ayushman App.",
+      "Download Ayushman Card and present at any empanelled hospital for cashless treatment."
+    ],
+    "official_portal": "https://beneficiary.nha.gov.in"
+  },
+  {
+    "scheme_id": "naps-apprenticeship",
+    "name": "National Apprenticeship Promotion Scheme (NAPS-2)",
+    "category": "Skill & Employment",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "benefit": "Monthly stipend support with 25% (up to INR 1,500/month) DBT reimbursement from Government of India.",
+    "eligibility": {
+      "target_group": "Youth aged 14-35 years who have passed Class 5 to 12, ITI, Diploma, or Graduation",
+      "max_family_income_inr": null,
+      "states": ["All India"]
+    },
+    "required_documents": [
+      "Aadhaar Card (KYC verified)",
+      "Educational / ITI / Diploma Certificate",
+      "Bank Account linked with DBT",
+      "Passport-size photograph"
+    ],
+    "application_steps": [
+      "Register as a candidate on apprenticeshipindia.gov.in.",
+      "Complete Aadhaar e-KYC and upload educational certificates.",
+      "Apply to listed industry apprenticeship opportunities and sign digital contract."
+    ],
+    "official_portal": "https://www.apprenticeshipindia.gov.in"
+  }
+]

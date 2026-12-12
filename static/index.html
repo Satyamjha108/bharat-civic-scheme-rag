@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharat Civic Scheme RAG</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; }
+    .container { max-width: 960px; margin: 0 auto; }
+    h1 { color: #38bdf8; margin-bottom: 4px; }
+    .sub { color: #94a3b8; margin-bottom: 24px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; }
+    input, select, button { padding: 10px 14px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; font-size: 14px; }
+    input { flex: 1; min-width: 240px; }
+    button { background: #0ea5e9; border: none; font-weight: 600; cursor: pointer; }
+    button:hover { background: #0284c7; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; background: #0369a1; color: #e0f2fe; margin-right: 6px; }
+    .ok { background: #065f46; color: #d1fae5; }
+    .no { background: #7f1d1d; color: #fee2e2; }
+    ul, ol { margin: 8px 0 0 20px; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bharat Civic Scheme RAG</h1>
+    <p class="sub">Grounded Hybrid Search (BM25 + Dense RRF) for Indian Education &amp; Civic Schemes</p>
+
+    <div class="card">
+      <h3>Ask About a Scheme</h3>
+      <div class="row">
+        <input id="q" value="AICTE Pragati scholarship documents for girl engineering student" />
+        <select id="mode">
+          <option value="hybrid">Hybrid RRF</option>
+          <option value="dense">Dense</option>
+          <option value="bm25">BM25</option>
+        </select>
+        <button onclick="ask()">Search</button>
+      </div>
+      <div id="answer-box" style="margin-top:16px;"></div>
+    </div>
+
+    <div class="card">
+      <h3>Quick Eligibility Checker</h3>
+      <div class="row">
+        <input id="income" type="number" value="240000" placeholder="Annual Family Income (INR)" />
+        <label><input id="student" type="checkbox" checked /> Active Student</label>
+        <label><input id="girl" type="checkbox" checked /> Girl Student</label>
+        <button onclick="checkElig()">Check Eligibility</button>
+      </div>
+      <div id="elig-box" style="margin-top:16px;"></div>
+    </div>
+  </div>
+  <script>
+    async function ask() {
+      const res = await fetch('/query', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ question: document.getElementById('q').value, retrieval_mode: document.getElementById('mode').value })
+      });
+      const data = await res.json();
+      const box = document.getElementById('answer-box');
+      box.innerHTML = `<p><strong>Grounded Answer</strong> (${data.latency_ms} ms):</p><p>${data.answer}</p>` +
+        data.citations.map(c => `
+          <div style="border-top:1px solid #334155;padding-top:10px;margin-top:10px;">
+            <span class="badge">${c.category}</span><strong>${c.name}</strong> (RRF: ${c.score})
+            <p style="color:#cbd5e1;margin:6px 0;">${c.benefit}</p>
+            <small>Docs: ${c.required_documents.join(', ')} · <a href="${c.official_portal}" target="_blank" style="color:#38bdf8;">Official Portal</a></small>
+          </div>`).join('');
+    }
+    async function checkElig() {
+      const res = await fetch('/eligibility-check', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          annual_family_income_inr: Number(document.getElementById('income').value),
+          is_student: document.getElementById('student').checked,
+          is_girl_student: document.getElementById('girl').checked
+        })
+      });
+      const data = await res.json();
+      document.getElementById('elig-box').innerHTML =
+        `<p>Eligible for <strong>${data.eligible_count}/${data.total_checked}</strong> schemes:</p>` +
+        data.results.map(r => `
+          <div style="margin-top:8px;">
+            <span class="badge ${r.eligible ? 'ok' : 'no'}">${r.eligible ? 'ELIGIBLE' : 'NOT ELIGIBLE'}</span>
+            <strong>${r.name}</strong> — <span style="color:#94a3b8;">${r.reason}</span>
+          </div>`).join('');
+    }
+  </script>
+</body>
+</html>
